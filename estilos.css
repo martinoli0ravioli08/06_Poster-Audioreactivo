@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --fondo: #9d00ff;
+    --texto: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+      font-family: "Helvetica", sans-serif;
+
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Arial, Helvetica, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+}
+
+.tarjeta {
+  
+    width: 100vw;
+    background: rgb(144, 84, 205);
+    height: 100vh;
+}
+
+#barra-controles {
+    display: flex;
+    gap: .5rem;
+    margin: 1em;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    padding: .6rem .9rem;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    background: hsl(272, 80%, 76%);
+    cursor: pointer;
+}
+
+#contenedor-p5 {
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    font-size: 4em;
+    margin: auto;
+}
+
